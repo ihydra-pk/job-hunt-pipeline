@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "Stop": [
+      { "hooks": [ { "type": "command",
+        "command": "osascript -e 'display notification \"Task finished\" with title \"Claude Code\" sound name \"Glass\"'" } ] }
+    ],
+    "Notification": [
+      { "hooks": [ { "type": "command",
+        "command": "osascript -e 'display notification \"Needs your input\" with title \"Claude Code\" sound name \"Ping\"'" } ] }
+    ]
+  }
+}

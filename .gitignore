@@ -1,0 +1,20 @@
+.env
+.sf/
+.sfdx/
+node_modules/
+data/
+output/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+credentials.json
+token.json
+client_secret*.json
+.venv/
+__pycache__/
+.DS_Store
+# Personal CVs, facts and photo stay local
+profile/*
+!profile/README.md

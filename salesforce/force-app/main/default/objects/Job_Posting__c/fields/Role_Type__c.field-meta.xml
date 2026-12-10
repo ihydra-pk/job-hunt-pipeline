@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role_Type__c</fullName>
+    <label>Role Type</label>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>crm</fullName>
+                <default>false</default>
+                <label>crm</label>
+            </value>
+            <value>
+                <fullName>it-support</fullName>
+                <default>false</default>
+                <label>it-support</label>
+            </value>
+            <value>
+                <fullName>data</fullName>
+                <default>false</default>
+                <label>data</label>
+            </value>
+            <value>
+                <fullName>ai-automation</fullName>
+                <default>false</default>
+                <label>ai-automation</label>
+            </value>
+            <value>
+                <fullName>other</fullName>
+                <default>false</default>
+                <label>other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
