@@ -25,9 +25,9 @@ As an M.Sc. student looking for a working-student job in Germany, I was getting 
 - **No duplicate jobs.** The job URL, with tracking parameters stripped, is the external ID for Salesforce upserts, so the same ad from two alert emails becomes one record.
 - **German or English.** The posting language decides whether the German or the English CV and letter are drafted.
 
-The rest of this README is a setup guide, so another student can run the pipeline with their own profile.
+## Setup guide
 
----
+The rest of this README shows another student how to run the pipeline with their own profile.
 
 The `/describe`, `/score`, `/draft` and `/applied` commands run in an AI coding agent. This guide uses **opencode** with an OpenAI-compatible API (for example your university's). The plain scripts work without any agent.
 
