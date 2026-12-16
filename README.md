@@ -12,6 +12,23 @@ Job alert emails ──► Gmail label "job-alerts" ──► fetch_gmail.py ─
                               you review, apply on the company site, then /applied JOB-xxxx
 ```
 
+## Why I built it
+
+As an M.Sc. student looking for a working-student job in Germany, I was getting a steady stream of job-alert emails from LinkedIn, Indeed and StepStone, in German and English. Tracking them by hand meant losing good ads and writing every CV from scratch. So I built the workflow I wanted: one list of jobs in Salesforce, a fit score for each, and a first draft of the application that I check and send myself.
+
+**Stack:** Python, Gmail API (read-only OAuth), Salesforce DX (custom object, list views, upserts through the `sf` CLI), LaTeX, AI coding agents (Claude Code / opencode)
+
+**Design choices**
+
+- **The AI can't invent experience.** A tailored CV may only reorder lines from the master CV and bold words. `tailor.py build` compares the two and stops with an error if anything else changed. Cover letters may only use facts from one facts file.
+- **A person sends every application.** The pipeline drafts, I review and apply. Nothing is submitted automatically.
+- **No duplicate jobs.** The job URL, with tracking parameters stripped, is the external ID for Salesforce upserts, so the same ad from two alert emails becomes one record.
+- **German or English.** The posting language decides whether the German or the English CV and letter are drafted.
+
+The rest of this README is a setup guide, so another student can run the pipeline with their own profile.
+
+---
+
 The `/describe`, `/score`, `/draft` and `/applied` commands run in an AI coding agent. This guide uses **opencode** with an OpenAI-compatible API (for example your university's). The plain scripts work without any agent.
 
 ---
